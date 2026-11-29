@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eyris.pw</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 32px 24px;
+            background-color: #f9fdfc;
+            color: #264653;
+            font-family: Verdana, Geneva, sans-serif;
+        }
+
+        main {
+            display: grid;
+            gap: 32px;
+            width: max-content;
+            max-width: 100%;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.2em;
+            font-size: clamp(48px, 9vw, 80px);
+            font-weight: bold;
+            line-height: 1;
+            letter-spacing: -0.02em;
+        }
+
+        .logo svg {
+            width: 1em;
+            height: 1em;
+            flex-shrink: 0;
+        }
+
+        .github {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            height: 44px;
+            padding: 0 22px;
+            border-radius: 22px;
+            background-color: #2a9d8f;
+            color: #ffffff;
+            font-size: 15px;
+            text-decoration: none;
+            transition: background-color 0.2s;
+        }
+
+        .github svg {
+            width: 14px;
+            height: 14px;
+        }
+
+        .github:hover,
+        .github:focus-visible {
+            background-color: #238579;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="logo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#2a9d8f" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+                <path d="M2.5 17V12A9.5 9.5 0 0 1 16.75 3.77"/>
+                <path d="M19.28 5.89A9.5 9.5 0 0 1 21.5 12v3"/>
+                <path d="M5.5 20.5V12a6.5 6.5 0 0 1 .87-3.25"/>
+                <path d="M8.27 6.68A6.5 6.5 0 0 1 18.5 12v7"/>
+                <path d="M8.5 22.5V12a3.5 3.5 0 0 1 7 0v10"/>
+                <path d="M12 12v11"/>
+            </svg>
+            <span>Eyris</span>
+        </div>
+
+        <a class="github" href="https://github.com/asim0326" target="_blank" rel="noopener">
+            Visit my GitHub
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4"/>
+            </svg>
+        </a>
+    </main>
+</body>
+</html>
